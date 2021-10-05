@@ -2,7 +2,7 @@ Nomad provides a simple, lightweight, qr-code focused user promotion tool with i
 
 The network provides 12 (boss) levels split into 4 classes
 
-# privledges
+# levels
 1. award badges.
 2. vote in contests.
 3. give badge awards.
@@ -16,7 +16,7 @@ The network provides 12 (boss) levels split into 4 classes
 10. create zones
 12. promote network authority.
 
-# levels
+# classes
 
 ## user
 Users are the workforce of the network.  They provide the bulk of the user base and are responsible for most interactions on the network.  Any user below boss level 2 are considered normal users.
