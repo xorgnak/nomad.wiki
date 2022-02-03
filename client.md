@@ -1,0 +1,9 @@
+# User
+where user is a username or phone number.
+`@user = U.new(IDS['user'])`
+* set user access to the max...
+`@user.attr[:boss] = 999999999`
+* set user class to the max...
+`@user.attr[:class] = 7`
+* set all badges to a million...
+`BADGES.each_pair {|b, d| @user.badge[b] = 1000000 }`
