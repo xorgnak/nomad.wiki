@@ -49,7 +49,7 @@ in a browser on the same network: `http://hostname.local` OR `http://10.0.0.2`
 6. owner: override everything.
 7. dev: you own the box, therefore it is yours.
 ## OP MODE
-![screen instance running nomad in op mode](op.png)
+![screen instance running nomad in op mode](https://github.com/xorgnak/nomad/blob/master/op.png)
 0. [emacs](https://www.gnu.org/software/emacs/): an all-in-one text-editor and much much more.
 1. [nomad](https://github.com/xorgnak/nomad): an interactive client for the nomad instance. 
 2. [bash](https://www.gnu.org/software/bash/): the bourne again shell.
