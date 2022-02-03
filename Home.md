@@ -27,16 +27,16 @@ Nomad provides a simple, lightweight, qr-code focused user promotion tool with i
 Let's assume you set you devices' hostname to 'hostname' and your network gives it an IP address of 10.0.0.2, how do you access it?
 
 #### op
-`ssh pi@hostname.local` OR `ssh pi@10.0.0.2`
-`op` starts an operator session.
+in a terminal on the same network: `ssh pi@hostname.local` OR `ssh pi@10.0.0.2`
+
+##### start an operator session
+`op`
 
 ##### create a user
-`Ctrl-a 1` to change focus to the nomad client.
-`LOGINS['pi'] = 'webpassword'`
+`Ctrl-a 1` to change focus to the nomad client, then `LOGINS['pi'] = 'webpassword'`
 
 #### web app
-`http://hostname.local` OR `http://10.0.0.2`
-
+in a browser on the same network: `http://hostname.local` OR `http://10.0.0.2`
 
 
 ## LEVELS
